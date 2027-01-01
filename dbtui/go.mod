@@ -4,7 +4,7 @@ go 1.25.0
 
 require (
 	github.com/AllenDang/giu v0.15.0
-	github.com/AllenDang/imgui-go v1.12.1-0.20220322114136-499bbf6a42ad
+	github.com/AllenDang/imgui-go/v3 v3.0.0
 )
 
 require (
